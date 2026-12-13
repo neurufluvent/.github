@@ -11,7 +11,6 @@ NEURUFLUVENT is an independent technology and engineering company focused on sof
 |---|---|---|
 | Software Engineering | Backend, APIs, databases, desktop applications, RPA | Competency |
 | AI & Machine Learning | NLP, text classification, local LLMs | Competency |
-| Robotics & Intelligent Systems | Control systems, embedded intelligence, sensors | R&D |
 | Research & Development | Model architectures, algorithms, prototypes | R&D |
 | Industrial AI & Automation | Predictive maintenance, anomaly detection, edge analytics | Future direction |
 
@@ -24,7 +23,6 @@ NEURUFLUVENT is an independent technology and engineering company focused on sof
 | [Elementwright RPA Studio](https://github.com/ilyali034/Elementwright-RPA-Studio) | Desktop environment for inspecting and automating applications | Early version (Inspector) |
 | Jarvis | Local voice AI assistant with language models, speech recognition and action execution | Not yet public |
 | [ML & NLP Research](https://huggingface.co/ilyali034) | Emotion and sentiment classification, sentence similarity, experimental MoE | Research |
-| NEUROHUMANOID | Robotics initiative combining mechanics, electronics, firmware and AI | Research initiative |
 
 ## Tech stack
 

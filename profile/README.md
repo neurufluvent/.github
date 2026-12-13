@@ -14,15 +14,6 @@ NEURUFLUVENT is an independent technology and engineering company focused on sof
 | Research & Development | Model architectures, algorithms, prototypes | R&D |
 | Industrial AI & Automation | Predictive maintenance, anomaly detection, edge analytics | Future direction |
 
-## Projects
-
-| Project | Description | Status |
-|---|---|---|
-| [Smart-Space](https://github.com/ilyali034/Smart-Space) | Smart space platform with a safety-checked command pipeline over MQTT | In development |
-| [Elementwright RPA Framework](https://github.com/ilyali034/Elementwright-RPA-Framework) | Windows UI Automation primitives with structured selectors | In development |
-| [Elementwright RPA Studio](https://github.com/ilyali034/Elementwright-RPA-Studio) | Desktop environment for inspecting and automating applications | Early version (Inspector) |
-| Jarvis | Local voice AI assistant with language models, speech recognition and action execution | Not yet public |
-| [ML & NLP Research](https://huggingface.co/ilyali034) | Emotion and sentiment classification, sentence similarity, experimental MoE | Research |
 
 ## Tech stack
 

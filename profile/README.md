@@ -1,5 +1,7 @@
 # NEURUFLUVENT
 
+![logo](./logo-light.png)
+
 **Intelligence Engineered.**
 Technology. Engineering. Intelligence.
 

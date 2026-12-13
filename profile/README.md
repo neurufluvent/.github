@@ -42,4 +42,3 @@ Engineering Excellence · Applied Research · Technological Independence · Prac
 
 We are open to discussing custom software and AI/ML development, prototype engineering, technical consulting and joint research.
 
-**Contact:** `[email]` · `[website]`

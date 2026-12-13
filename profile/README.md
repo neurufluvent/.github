@@ -1,5 +1,3 @@
-# NEURUFLUVENT
-
 ![logo](./logo-light.png)
 
 **Intelligence Engineered.**
